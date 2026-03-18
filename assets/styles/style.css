@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: background 0.8s ease;
+    background: linear-gradient(to top, rgb(120, 234, 228), rgb(255, 174, 199));
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+    align-items: center;
+    background-color: transparent;
+    width: 80%;
+    height: 80%;
+    justify-content: center;
+}
+
+.weather-head {
+    font-size: 4rem;
+    color: white;
+    line-height: 1rem;
+    text-shadow: 0 0 0.2rem black;
+}
+
+.weather-container {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    backdrop-filter: blur(3rem);
+    border: 0.1rem solid rgba(255, 255, 255, 0.5);
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+#CITY-INPUT {
+    flex: 1;
+    padding: 1rem;
+    border-radius: 0.3rem;
+    border: 0.1rem solid rgba(0, 0, 0, 0.5);
+    font-size: 1.5rem;
+}
+input:focus {
+    outline: none;
+}
+
+#GET-WEATHER {
+    flex: 0.4;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: white;
+    border-radius: 0.3rem;
+    border: 0.1rem solid rgba(0, 0, 0, 0.5);
+    background: linear-gradient(to bottom, yellow, orange);
+    text-shadow: 0.1rem 0rem 0.1rem black;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+#GET-WEATHER:hover {
+    transform: scale(1.05);
+}
+
+.result {
+    font-size: 1.2rem;
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    border-radius: 0.5rem;
+    backdrop-filter: blur(3rem);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 80%;
+    flex-wrap: wrap;
+}
+.result > h2 {
+    font-size: 3rem;
+    color: white;
+    text-shadow: 0.1rem 0 0.1rem black;
+}
+.temp {
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    margin-left: auto;
+    font-size: 2rem;
+    color: white;
+    text-shadow: 0 0 0.4rem orange;
+}
+
+.icon {
+    font-size: 4rem;
+}
